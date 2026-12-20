@@ -3,7 +3,7 @@
 
 package:
   name: r-rjdbc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 37f347aa23319ed44cb224f9fc1f694420c3a836b6da39381db572690e7f6219
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
